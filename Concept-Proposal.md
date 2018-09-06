@@ -4,9 +4,7 @@ People are able to receive a number of information due to the rapid development 
 # Concept 
 The concept will be developed as a database system or web plugin app and the main purpose of the application is too let user define is the news are fake news or not. This concept mainly inspired from the Zotero we used in pair research. The user can define the news are useful and trustable quickly when using this application.
 
-The concept product has divided in to 4 key concepts: Identify, Store, Report and Endorse
- 
-In identify concepts, user can simply identify news by notify of the systems when a user clicks on or access the news the system will scan the whole system is there a fakes news record. If the news is on the black lists, then there will be a pop up notify user. The whole process hopefully won’t take longer than 30 secs as in our plan the main keyword to search is the news title next will be the author.
+The concept product has divided in to 4 key concepts: Identify, Store, Report and Endorse. In identify concepts, user can simply identify news by notify of the systems when a user clicks on or access the news the system will scan the whole system is there a fakes news record. If the news is on the black lists, then there will be a pop up notify user. The whole process hopefully won’t take longer than 30 secs as in our plan the main keyword to search is the news title next will be the author.
  
 In store function, if the system cannot identify the news and there is no record in the system then user is able to add the news to system if user think this is a fake news. However not all input is able to add into the fake news system as there may be malicious input therefore this link to the endorse concepts. Every input or add must be endorse by the admin or other users before officially add into system. This can be largely decrease the malicious usage of the system and increase the credibility of the system.
  

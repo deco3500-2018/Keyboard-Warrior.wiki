@@ -189,9 +189,6 @@ In order to know how people think about fake news, our team have created a googl
 **Mockingbot/Adobe suite:**
 As Mockingbot have a fully functional for prototype, our team have decided to use it to implement the low-fi prototype and use it to do more testing while using google form to collect the impression of the prototype for users. The data will be collected and implement into the next step. For the High-fi prototype, we planning to use Adobe suite(Xd, Ps and Id) to design.
 
-**Data:**
-<a href="https://www.snopes.com/video/">Snopes</a>
-
 
 # Score Team Analysis
 

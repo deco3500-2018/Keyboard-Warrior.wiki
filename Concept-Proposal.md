@@ -201,6 +201,7 @@ For the purpose of this project, there are various of researches and platforms t
 
 ### Challenges
 
+For the challenges of this project, it might be difficult to retrieve and compare the data and based on the comparison result to define the fake news. Another potential problem might be the definition of the ‘fake news’, as there are multiplicity of news available on the web and individuals might be confused with the authenticity of the news, so it might be difficult to define the fake news.
 ### Options
 
 ### Responses

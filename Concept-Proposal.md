@@ -37,6 +37,110 @@ The project will start with creating a Google Docs for distributing the task and
 The mainly social media that we use to communicate with each other is Wechat. Members are expected to check their message daily, requiring a response only if it concerns them. If members do not respond within 24 hours, additional forms of communication will be utilised to avoid miscommunication. If a member remains unresponsive and uncooperative for more than two days after additional actions have been undertaken to reach them, they will be considered out of contact with the group.
 
 # Plan
+<table style="width:100%">
+<tr>
+<th>Project Phase</th>
+<th>Description</th>
+<th>Date</th>
+<th>Notes</th>
+</tr>
+<tr>
+<th>Group Phase</th>
+<th>Forming Group</th>
+<th>22/08/2018</th>
+<th>Discuss need to do for the rest of the semester</th>
+</tr>
+<tr>
+<th>Group Phase</th>
+<th>Gathering ideas for domain</th>
+<th>25/08/2018</th>
+<th>Domain: Fakes news or plastic bag waste</th>
+</tr>
+<tr>
+<th>Group Phase</th>
+<th>Group conversation agreement</th>
+<th>26/08/2018</th>
+<th>Finish the team charter</th>
+</tr>
+<tr>
+<th>Research phase</th>
+<th>Research into Fake news</th>
+<th>29/08/2018</th>
+<th>Decided to go for fake news and case study-'Falun Gong'</th>
+</tr>
+<tr>
+<th>Research phase</th>
+<th>Prepare the interviews question</th>
+<th>29/08/2018</th>
+<th>Looking for target users and prepare for interview</th>
+</tr>
+<tr>
+<th>Research phase</th>
+<th>Research into exceed solution</th>
+<th>01/09/2018</th>
+<th>What is the exceed solution and how it inspires our design</th>
+</tr>
+<tr>
+<th>Requirement Phase</th>
+<th>Gathering all necessary information and write the GitHub wiki</th>
+<th>01/09/2018</th>
+<th>Finish the Proposal and check it</th>
+</tr>
+<tr>
+<th>Requirement Phase</th>
+<th>Progress presentation</th>
+<th>05/09/2018</th>
+<th>A3: Concept Proposal Due 16:00</th>
+</tr>
+<tr>
+<th>Design Phase</th>
+<th>Designing Prototype</th>
+<th>12/09/2018</th>
+<th>Finish draft and getting feedback from tutor</th>
+</tr>
+<tr>
+<th>Design Phase</th>
+<th>Designing Prototype</th>
+<th>19/09/2018</th>
+<th>UX Testing & UI Testing with second draft</th>
+</tr>
+<tr>
+<th>Design Phase</th>
+<th>Designing Prototype</th>
+<th>26/09/2018</th>
+<th>Create Low-Fi Prototype</th>
+</tr>
+<tr>
+<th>Design Phase</th>
+<th>Designing Prototype</th>
+<th>05/10/2018</th>
+<th>Low-Fi Prototype testing and evaluate from feedback</th>
+</tr>
+<tr>
+<th>Construction Phase</th>
+<th>Building of final product</th>
+<th>05/10/2018</th>
+<th>Start to build the actual product from the base of prototype</th>
+</tr>
+<tr>
+<th>Construction Phase</th>
+<th>Building of final product</th>
+<th>12/10/2018</th>
+<th>Keep on work on the product keep getting feedback from tutor</th>
+</tr>
+<tr>
+<th>Construction Phase</th>
+<th>Present the final product in class</th>
+<th>23/10/2018</th>
+<th>Final product due by 16:00</th>
+</tr>
+<tr>
+<th>Construction Phase</th>
+<th>Building of final product</th>
+<th>29/10/2018</th>
+<th>Finish the final product Final test on the workshop</th>
+</tr>
+</table>
 
 # Plan of Work
 ## Research Phase
@@ -89,7 +193,10 @@ As Mockingbot have a fully functional for prototype, our team have decided to us
 
 ### Strengths
 
-For this team, all the members are experiencing in programming and interaction design but everyone has their own area of expertise so that it eliminated duplicate work. 
+For the team, all members are experiencing in programming and interaction design but everyone has their own area of expertise so that it eliminated duplicate work which allows us to work more efficiently. 
+
+For the purpose of this project, there are various of researches and platforms that used to prevent fake news. As the previous session mentioned, this project contains a fake news database which defined fake news. Through the use of these data, we can gain a better understanding of the concept and build a fully integrated information system.
+
 
 ### Challenges
 

@@ -206,7 +206,7 @@ For the challenges of this project, it might be difficult to retrieve and compar
 Option can be understood as opportunity and risk, the opportunity is also risk, the risk is also opportunity.As far as we know, the transmission of information through the Internet has become the mainstream way currently, and most people use the Internet to obtain new information. This means that the database system or the web plugin we design will have a big market. Because many people will need such products to help them judge whether the information is true or wrong. On the other hand, however, as mentioned before, due to the rapid development of information technology, similar products already exist, so our products will face great competitive pressure. If we want to stand out in the same category, we need to ensure that the user interface or function is better than other products. This means our workload will be increased.
 
 ### Responses
-For the response area, the response we expect from the user is that this product effectively helps them identify the information on the internet and also collect more accurate database from users to improve the functionality of the product.
+For the response area, we expect from the user is that this product effectively helps them identify the information on the internet and also collect more accurate database from users to improve the functionality of the product.
 
 ### Effectiveness
-Our products should be effective and reliable, because we will design our products according to the needs of users, and a lot of real data will help us complete the design.
+The team should using the reliable systems for data collection and information management, as it required lots of data to identify the fake news. Also, considering the fluidity of the system so that users can easily to use the application.  

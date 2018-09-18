@@ -1,5 +1,6 @@
 # Prototype
 ### work flow
+![work flow](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/work%20flow.png)
 <a href="https://free.modao.cc/app/deda0lECKpOrHHSLd4sk1T9m74bNmcU#screen=sF09524F0DD1537281802971">Prototype</a>
 
 # Interview

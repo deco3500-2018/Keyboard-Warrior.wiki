@@ -23,3 +23,6 @@ Mr. Richard is a lecture of Comu1140 course and he has been a journalist back he
 
 ### Interview 6 retired old man
 The interview think that fake news isn’t really are big problem as his personal experience nothing really affect his personal life. When reading news, he will not fully trust what it writes in the newspaper. He will try to think the situation of each opinion first instead of judge first. One of the biggest fake news he remembers is the Australia prime mister Harold Holt disappear that are occurs 1967. It got so many conspiracy theories with that such as he is a spy from china. He states that this is just a jokes to him and nothing trust these kind of theories but he think this is also a kind of fake news. 
+
+### Outcome of the Standup
+For this stand up we have present the data and feedback we connect from the interviews to the tutor, this help us to inspire our design. However, tutor think we could focus more on how 2group of people with different views can define what is fake news. Therefore we kind of on track but more investigation have to be done in other to finish the design

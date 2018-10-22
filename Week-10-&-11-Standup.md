@@ -41,3 +41,7 @@ Voting: After users read through all the evidence, they are allowed to vote for 
 ![prototype4](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/3500/4.png)
 ![prototype5](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/3500/5.png)
 ![prototype6](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/3500/6.png)
+
+
+### Outcome of the standup
+In this standup we have present our prototype to the tutor and explain to them. However the tutor did not like the ideas due to the fact the ideas did not really realte what we get form the interview. We build the prototype in our own without any support therefore more research have to be done and many of ideas have to be change too. There are only few weeks left therefore we have to rush  

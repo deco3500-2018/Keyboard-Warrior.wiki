@@ -33,7 +33,7 @@ In this week, everything needs to be done as soon as possible since the showcase
 
 # The List of work
 
-*** ShaoWei Huang**
+**ShaoWei Huang**
 
 1. Work Flow
 2. Test Plan
@@ -44,7 +44,7 @@ In this week, everything needs to be done as soon as possible since the showcase
 7. Coding the mobile app (Layout)
 
 
-*** RongJie Lin**
+**RongJie Lin**
 
 1. Research
 2. Final Prototype
@@ -53,5 +53,5 @@ In this week, everything needs to be done as soon as possible since the showcase
 5. Work Flow 
 6. Interview
 
-*** Zhe Xu**
-*** Cheung Yiu Hin**
+**Zhe Xu**
+**Cheung Yiu Hin**

@@ -34,6 +34,16 @@ In this week, because everything needs to be done, it will be showcase in the ne
 # The List of work
 
 * ShaoWei Huang
+
+1. Work Flow
+2. Test Plan
+3. User Testing
+4. Research
+5. Brochure
+6. second Prototype design
+7. Coding the mobile app (Layout)
+
+
 * RongJie Lin
 * Zhe Xu
 * Cheung Yiu Hin

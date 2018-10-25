@@ -19,13 +19,6 @@ The google from link can be found on : [Google from link](https://docs.google.co
 The prototype link can be found on : [Prototype](https://free.modao.cc/app/deda0lECKpOrHHSLd4sk1T9m74bNmcU#screen=sF09524F0DD1537281802971)
 
 
-The structure of our prototype 1:   
-                
-+ User testing
-    + Background & Purpose
-    + Testing Process & Agenda  
-    + Testing Procedure
-    + Evaluation
-    + Data of result 
+
 
 

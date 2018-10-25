@@ -36,13 +36,13 @@ An 11-year-old girl's report that a man tried to cut off her hijab as she walked
 
 ## Concept
    
-* What is keyboard-warrior?
+###  What is keyboard-warrior?
 
 Keyboard-Warrior is a mobile app that helps people define what is Fake New. "Help" doesn't mean to provide some information, then tell people that this is fake news, we want to pass some of the news to people through our software. At the beginning, we don't tell the user whether the news is fake or not. We want the user to think for themselves first, and then make judgments through the display of the materials. If we tell users at the outset that this is fake news, they will always judge with the first impression in their hearts.
 
 The mobile software we designed is aimed at everyone, because Fake News can be found in everyday life such as social software or some websites. Especially for some people who like to go online, because the online fake news is the most. Because of the virtual network, people can freely comment or send some messages to others through the Internet, so we make this mobile phone software to help people define what is Fake News.
 
-* Guide to Use
+### Guide to Use
 
 Users can enter the mobile phone software and then search for topics of interest to them.
 
@@ -52,19 +52,19 @@ Users can support some news whether it is Fake News and provide some evidence in
 
 There is a personal homepage where users can watch the news they have viewed.
 
-* Problem Space
+### Problem Space
 
-* Design Process
+#### Design Process
       
-     1. First Prototype
+     * First Prototype
 
 The prototype layout design is our main first step, and then we are developing the functions that we want to be implemented. The first prototype is just the rough model that we initially want to design. We still need to improve our prototype based on the participants suggestions and feedback.
 
-     2. Second prototype
+     * Second Prototype
 
 According to the feedback from the tutors and the participants, we have made a new refinement of our design, we are going to make the entire app directly through coding without using Prototype. Due to the manufacturing process, we encountered a lot of problems and time constraints. We generally made the layout of the mobile phone and the background of the mobile phone software, but the front end of the mobile phone software could not be implemented.
 
-     3.Final Prototype
+     * Final Prototype
 
 After discussions with the tutor and the team members, we intend to show the unimplemented things to the user through Prototype. 
 

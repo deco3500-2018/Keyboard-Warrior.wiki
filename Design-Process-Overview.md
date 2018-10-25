@@ -45,5 +45,10 @@ In this week, because everything needs to be done, it will be showcase in the ne
 
 
 * RongJie Lin
+1. Research
+2. Final Prototype
+3. App development (all functionalities)
+4. Evaluation of the outcome during Week 10-11
+
 * Zhe Xu
 * Cheung Yiu Hin

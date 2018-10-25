@@ -73,9 +73,6 @@ public class Constants {
 
 
 
-Improvement of UI:
-As the ListView() method not yet implemented, the UI cannot be done
-
 ## Screenshot of the App
 ![app icon](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/app%20screenshot_3.jpg)
 ![app start page](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/app%20screenshot_2.jpg)

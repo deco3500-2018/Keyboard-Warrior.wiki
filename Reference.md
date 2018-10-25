@@ -11,3 +11,7 @@
 <p><b>How AI can identify fake news and warn advertisers who want to avoid it</b>https://qz.com/1303275/what-is-fake-news-how-ai-can-identify-it-and-warn-advertisers/</p>
 <p><b>BBC to help students identify 'fake news'</b>https://www.bbc.com/news/entertainment-arts-42242630</p>
 <p><b>How to Spot Fake News</b>https://www.psychologytoday.com/us/blog/socially-relevant/201711/how-spot-fake-news</p>
+<p><b>BETTER ONLINE TOOLS GIVE YOU MORE WAYS TO CHECK ‘FAKE NEWS’</b>https://www.futurity.org/online-tools-fake-news-1762082/</p>
+<p><b>Fake Or Real? How To Self-Check The News And Get The Facts</b>https://www.npr.org/sections/alltechconsidered/2016/12/05/503581220/fake-or-real-how-to-self-check-the-news-and-get-the-facts</p>
+<p><b>Fake Or Real? How To Self-Check The News And Get The Facts</b>https://www.npr.org/sections/alltechconsidered/2016/12/05/503581220/fake-or-real-how-to-self-check-the-news-and-get-the-facts</p>
+<p><b>FRAUD HELP DESK THE DUTCH NATIONAL ANTI-FRAUD HOTLINE</b>https://www.fraudhelpdesk.org/impersonation-multi-purpose-tool-identity-fraud/</p>

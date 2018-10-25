@@ -15,6 +15,10 @@ Welcome to the Keyboard-Warrior wiki!
    * Week 10 & 11
    * Week 12
 
+* Prototype
+    * Prototype 1
+    * Prototype 2
+
 * Resource
    * Reference
    * User Testing Result

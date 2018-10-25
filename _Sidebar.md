@@ -19,4 +19,4 @@
 
 * Resource 
   * [Reference](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Reference)
- 
+  * [User Testing Result](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Result-of-the-user-testing)

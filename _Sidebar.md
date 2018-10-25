@@ -9,6 +9,9 @@
    * [Week 10 & 11](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Week-10-&-11-Standup)
    * [Week 12](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Week-12-standup)
 
+* App
+  * [App](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/App)
+
 * Resource 
   * [Reference](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Reference)
  

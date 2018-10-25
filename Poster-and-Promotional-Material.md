@@ -54,15 +54,19 @@ There is a personal homepage where users can watch the news they have viewed.
 
 * Problem Space
 
+* Design Process
+      
+     1. First Prototype
 
+The prototype layout design is our main first step, and then we are developing the functions that we want to be implemented. The first prototype is just the rough model that we initially want to design. We still need to improve our prototype based on the participants suggestions and feedback.
 
+     2. Second prototype
 
+According to the feedback from the tutors and the participants, we have made a new refinement of our design, we are going to make the entire app directly through coding without using Prototype. Due to the manufacturing process, we encountered a lot of problems and time constraints. We generally made the layout of the mobile phone and the background of the mobile phone software, but the front end of the mobile phone software could not be implemented.
 
+     3.Final Prototype
 
-
-
-
-
+After discussions with the tutor and the team members, we intend to show the unimplemented things to the user through Prototype. 
 
 
 

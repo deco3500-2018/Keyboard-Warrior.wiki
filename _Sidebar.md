@@ -2,7 +2,7 @@
    * [Home](https://github.com/deco3500-2018/Keyboard-Warrior/wiki)
    * [Project Proposal](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Concept-Proposal)
    * [Design Process Overview](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Design)
-   * [Poster and Promotional Material](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Poster and Promotional Material)
+   * [Poster and Promotional Material](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Poster)
 
 * Stand Ups
    * [Week 9](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Week-09-Stand-up)

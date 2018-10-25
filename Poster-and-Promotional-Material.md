@@ -4,7 +4,7 @@
 
 ### Future Development 
 
-In future development, we want to develop a real-time fact check system that can be used in a cross-platform messaging app, URL links and social media website. This can increase the convenience for daily life. 
+In future development, we want to develop a real-time fact check system that can be used in a cross-platform messaging app, URL links and social media website. This can increase the convenience of daily life. 
 
 * What fact check app work? 
 
@@ -15,14 +15,14 @@ information and this can decrease the spread of fake news.
 
 * Problem Space 
 
-In nowadays fake news is worldwide problems and spread though the whole internet. The false information is then often reverberated as misinformation in social media but sometimes it can also have found in mainstream media. They are created and written to damage an agency, entity and person to gain financially and politically advantages. Therefore, it is very hard for normal people to define an information can be trust of not. Even people search related source to prove a news this may take a lot of time to do it.
+In current society, fake news is worldwide problems and spread through the whole internet. The false information is then often reverberated as misinformation in social media but sometimes it can also have found in mainstream media. They are created and written to damage an agency, entity and person to gain financially and politically advantages. Therefore, it is very hard for normal people to define an information can be trust or not. Even people search related source to prove a news this may take a lot of time to do it.
 
 ### Background Research  
 
 * Fake news in the 2016 US presidential election campaign
 
-During the election, a specific concern has been the effect of false stories— “fake news,”  as it has been dubbed—circulated on social media. There is evidence shows that over 62  percent of US adults get news on social media and the most well-known fake news  stories are widely share on Facebook. Through that there is report show that many  people believe who read those fake news stories without any concern and those well-  known fake news are news that favor Trump over Hillary Clinton. Overall there are commentators state that Donald Trump would not have been elected president by 
-getting benefit from those fake news. In this case we can see our fake news affect politic. 
+During the election, a specific concern has been the effect of false stories— “fake news,”  as it has been dubbed—circulated on social media. There is evidence shows that over 62 per cent of US adults get news on social media and the most well-known fake news stories are widely shared on Facebook. Through that, there is report show that many people believe who read those fake news stories without any concern and those well-  known fake news are news that favour Trump over Hillary Clinton. Overall there are commentators state that Donald Trump would not have been elected president by getting benefit from
+ those fake news. In this case, we can see our fake news affect politic. 
 
 * Alleged hijab attack on 11-year-old Toronto girl
 

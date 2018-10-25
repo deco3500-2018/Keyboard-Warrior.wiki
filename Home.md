@@ -1,7 +1,6 @@
 Welcome to the Keyboard-Warrior wiki!
 
-[Our Poster and the Promotional Material](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Poster)
-
+[Our Poster and the Promotional Material](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Poster-and-Promotional-Material)
 
 # Key Page
 

@@ -36,3 +36,10 @@ An 11-year-old girl's report that a man tried to cut off her hijab as she walked
 
 * Concept
    What is keyboard-warrior?
+
+#Final product
+#### [Final Prototype](https://modao.cc/app/gPwSbPu7W4ewvxHQiv3BnMiW6pzNKTl/embed)
+
+#### [App file](https://github.com/deco3500-2018/Keyboard-Warrior/tree/master/KW)
+
+#### [App wiki](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/App)

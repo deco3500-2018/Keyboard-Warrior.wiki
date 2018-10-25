@@ -38,9 +38,14 @@ A fact check website made by college students in USA in there they have check th
 
 # Reference
 
-Gahirwal, M., Moghe, S., Kulkarni, T., Khakhar, D. and Bhatia, J. (2018). Fake News Detection. IJARIIT, 4(1).
-Rubin, V., Chen, Y. and Conroy, N. (2015). Deception  detection for news: Three  types of fakes. Proceedings of the Association for Information Science and Technology, 52(1), pp.1-4. Meetthefacts.com. (2018). Meet the Facts : Meet the Press Needs Fact-check ing. [online] Available at: http://meetthefacts.com/ [Accessed 16 Oct. 2018].
-P´erez-Rosas, V., Kleinberg, B., Lefevre, A. and Mihalcea, R. (2017). Automatic Detection of Fak e News. Computer Science and Engineering, University of Michigan ,Department of Psychology, University of Amsterdam.
+* Gahirwal, M., Moghe, S., Kulkarni, T., Khakhar, D. and Bhatia, J. (2018). Fake News Detection. IJARIIT, 4(1).
+
+
+* Rubin, V., Chen, Y. and Conroy, N. (2015). Deception  detection for news: Three  types of fakes. Proceedings of the Association for Information Science and Technology, 52(1), pp.1-4. 
+
+* Meetthefacts.com. (2018). Meet the Facts : Meet the Press Needs Fact-check ing. [online] Available at: http://meetthefacts.com/ [Accessed 16 Oct. 2018].
+
+* P´erez-Rosas, V., Kleinberg, B., Lefevre, A. and Mihalcea, R. (2017). Automatic Detection of Fak e News. Computer Science and Engineering, University of Michigan ,Department of Psychology, University of Amsterdam.
 
 
 ### Outcome of the standup

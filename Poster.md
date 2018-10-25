@@ -28,6 +28,6 @@ getting benefit from those fake news. In this case we can see our fake news affe
 
 An 11-year-old girl's report that a man tried to cut off her hijab as she walked to school. This event has turn to a big problem when it comes to racial and religion attack. This has affect thought the racial relationship between the racial in Canada and harm the trust between others. Even the prime mister of Canada has come out to blame the murderer who did that. However, after the police department investigate the case it come out that this event never happens but the news has already spread in the mainstream media and did harm the country. 
 
-## Prototype on Poster
+## Final version of Poster
 
-
+![](https://raw.githubusercontent.com/deco3500-2018/Keyboard-Warrior/master/pitch%20poster.png)

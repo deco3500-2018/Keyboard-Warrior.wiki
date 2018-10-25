@@ -54,6 +54,10 @@ There is a personal homepage where users can watch the news they have viewed.
 
 ### Problem Space
 
+Along with the rapid development of online media, online media has further accelerated the dissemination of information, and has further increased the information capacity of communication, which greatly facilitates people's information acquisition. However, there have been many false news on the Internet. Studying the causes, harms and countermeasures of fake news on the Internet is of great significance to the healthy, sustained and healthy development of modern online media.
+
+Fake news can't be solved at all. Due to the extensive nature of virtual networks, fake news can be produced and sent to others at any time. People don't have a special definition of fake news, and there is no deep understanding. Many people pass other people's convey or some social media push messages.
+
 #### Design Process
       
      * First Prototype

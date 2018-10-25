@@ -1,7 +1,7 @@
 * Keyboard-Warrior
    * [Home](https://github.com/deco3500-2018/Keyboard-Warrior/wiki)
    * [Project Proposal](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Concept-Proposal)
-   * [Design Process Overview](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Design)
+   * [Design Process Overview](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Design-Process-Overview)
    * [Poster-and-Promotional-Material](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Poster-and-Promotional-Material)
 
 * Stand Ups

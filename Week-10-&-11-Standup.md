@@ -23,10 +23,11 @@ Description of the process:
 
 
 # Evaluation
-For the project, since we found that some news remains controversial and it is hard to design an actual system to analyse and provide a result to the users. For example, some religion like 'falungong', for those people who are not familiar with it might think 'this is a religion' or 'Chinese government had blocked this religion'. During the implementation phase, we found that it is difficult to use two datasets and compare the accuracy of the news. Also, from the feedback that we got from people, most of them stated that they won't notice if the news is fake or actual as there is no proof to say that this news is fake/real. Therefore, we decided to design our prototype in this way.
+For the project, since we found that some news remains controversial and it is hard to design an actual system to analyse and provide a result to the users. For example, some religion like 'falungong', for those people who are not familiar with it might think 'this is a religion' or 'Chinese government had blocked this religion'. During the implementation phase, we found that it is difficult to use two datasets and compare the accuracy of the news. Also, from the feedback that we got from people, most of them stated that they won't be noticed if the news is fake or actual, as there is no proof to say that this news is fake/real while some of them mentioned they will see the publisher and other users' comments to differentiate the accuracy of news as well as read through other relevant news. Therefore, we decided to design our prototype in this way.
 There are some features should be added in the prototype, such as:
 Evidence of fake news: As so many people mentioned they won't be noticed if the news is fake news. Therefore, when users are reading the news, there is always an evidence to prove the accuracy of the news
 Voting: After users read through all the evidence, they are allowed to vote for the news and the voting result will be displayed on the screen.
+
 
 
 

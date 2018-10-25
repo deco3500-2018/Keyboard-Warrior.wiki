@@ -4,18 +4,18 @@ Welcome to the Keyboard-Warrior wiki!
 # Key Page
 
 * Keyboard-Warrior
- * Home
- * Project Proposal
- * Design Process Overview
- * Poster
+   * Home
+   * Project Proposal
+   * Design Process Overview
+   * Poster
 
 * Stand Ups
- * Week 9
- * Week 10 & 11
- * Week 12
+   * Week 9
+   * Week 10 & 11
+   * Week 12
 
 * Resource
- * Reference
+   * Reference
 
 # Process Documentation
 

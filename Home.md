@@ -2,6 +2,7 @@ Welcome to the Keyboard-Warrior wiki!
 
 
 # Key Page
+
 * Home Page 
 * Concept Proposal
 * Reference
@@ -46,3 +47,9 @@ Welcome to the Keyboard-Warrior wiki!
      3. Meet The Facts
 
 * Outcome Of The Stand Up
+
+# Team members
+* ShaoWei Huang - 
+* RongJie Lin - 
+* Zhe Xu -
+*  -  

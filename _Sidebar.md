@@ -15,7 +15,6 @@
 * Prototype
     * [prototype 1](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Prototype-1)
     * [prototype 2](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Prototype-2)
-    * [prototype 3](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Prototype-3)
 
 * Resource 
   * [Reference](https://github.com/deco3500-2018/Keyboard-Warrior/wiki/Reference)

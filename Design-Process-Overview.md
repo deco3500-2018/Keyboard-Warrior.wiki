@@ -17,7 +17,7 @@ Based on the results of the first prototype test, we decided to make some adjust
 
 During the holidays, we organized a group meeting. We combined the feedback from the teacher with the feedback from the participants to redesign our prototype. We have developed a test plan and a new prototype. We also made a background of the mobile app. But we still feel that the design aspect is too simple. We have done some research and hope to get some new inspiration from the research.
 
-At stand up, we showed our prototype to our tutor again and explained how our prototype is used. However, Tutor doesn't like these ideas because they don't really achieve what we get from the interview. We build our own prototypes without any support, so more research must be done and many ideas must change. Because tutor thinks our prototype does not let users know if this news is fake news.
+At stand up, we showed our prototype to our tutor again and explained how our prototype is used. However, Tutor doesn't like these ideas because they don't really achieve what we get from the interview. We build our own prototypes without any support, so more research must be done and many ideas must change. Because tutor thinks our prototype does not let users know if this news is fake news. And in our prototype, Tutor is very satisfied with our new feature. Based on the feedback from the previous participants, we decided to design a data section. The user can see how many people support the what news is Fake or Not. And users are allowed to enter their own ideas or the reasons and evidence they support in the discussion board below.
 
 
 

@@ -48,3 +48,13 @@ Suggestions added in the future include the re-layout of the Prototype homepage.
 Decide: Make changes and adjustments to the Prototype element build through group discussions and optimize the overall interface layout of Prototype. This may require further testing and group discussion to decide.
 
 ### Dtat of reesult: 
+
+![](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/testing%20result/1.png)
+
+![](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/testing%20result/2.png)
+
+![](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/testing%20result/3.png)
+
+![](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/testing%20result/4.png)
+
+![](https://github.com/deco3500-2018/Keyboard-Warrior/blob/master/testing%20result/5.png)

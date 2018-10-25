@@ -50,7 +50,7 @@ In this week, because everything needs to be done, it will be showcase in the ne
 3. App development (all functionalities)
 4. Evaluation of the outcome during Week 10-11
 5. Work Flow 
-
+6. Interview
 
 * Zhe Xu
 * Cheung Yiu Hin

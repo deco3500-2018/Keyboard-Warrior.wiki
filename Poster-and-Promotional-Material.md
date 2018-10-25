@@ -69,7 +69,22 @@ According to the feedback from the tutors and the participants, we have made a n
 After discussions with the tutor and the team members, we intend to show the unimplemented things to the user through Prototype. 
 
 
+### Strength and _Limitations_
 
+_Strength_
+ 
+
+Reasonable - Design decisions are based on discussions between our team members and we do some surveys, while the latter changes refer to the results of user testing and some of the tutor's recommendations to re-create new designs.
+
+Acceptable - Users can learn some of the latest news through our mobile phone software and they can search for topics of interest to them.
+
+Features - Users can watch other users' reviews in the discussion board to find out what they don't realize.
+
+_Limitations_
+
+Integrity - we just designed the basic layout and the back end of the mobile software, some designs have not been implemented
+
+Aesthetics - Due to time constraints, our mobile phone software still needs to be improved in terms of aesthetics.
 
 
 

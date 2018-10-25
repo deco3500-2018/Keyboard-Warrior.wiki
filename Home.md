@@ -8,7 +8,7 @@ Welcome to the Keyboard-Warrior wiki!
    * Home
    * Project Proposal
    * Design Process Overview
-   * Poster
+   * Poster and Promotional Material
 
 * Stand Ups
    * Week 9
@@ -17,6 +17,7 @@ Welcome to the Keyboard-Warrior wiki!
 
 * Resource
    * Reference
+   * User Testing Result
 
 # Process Documentation
 

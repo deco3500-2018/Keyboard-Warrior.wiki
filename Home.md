@@ -48,8 +48,3 @@ Welcome to the Keyboard-Warrior wiki!
 
 * Outcome Of The Stand Up
 
-# Team members
-* ShaoWei Huang - 
-* RongJie Lin - 
-* Zhe Xu -
-*  -  

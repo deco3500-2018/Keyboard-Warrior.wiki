@@ -50,4 +50,10 @@ In this week, because everything needs to be done, it will be in the showcase ne
 4. Evaluation of the outcome during Week 10-11
 
 * Zhe Xu
+1.First prototype
+2.Test Plan
+3.User Testing
+4.Logo Design
+5.Pitch Poster Design
+
 * Cheung Yiu Hin
